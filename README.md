@@ -5,3 +5,5 @@ SkillBridge: AI Career and Community Learning Platform. This is a group project.
 Figma Link: https://www.figma.com/design/yEVTfRC5KdA8LzKRIPhJST/471-assignment-1?node-id=0-1&t=t4OzaVexP1Vt9hWa-1
 
 Prototype Link: https://www.figma.com/proto/yEVTfRC5KdA8LzKRIPhJST/471-assignment-1?node-id=0-1&t=t4OzaVexP1Vt9hWa-1
+
+Whole Project link: https://github.com/Fa11en-GG/SkillBridge-CSE_471_project
