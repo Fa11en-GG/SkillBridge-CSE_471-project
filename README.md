@@ -7,3 +7,5 @@ Figma Link: https://www.figma.com/design/yEVTfRC5KdA8LzKRIPhJST/471-assignment-1
 Prototype Link: https://www.figma.com/proto/yEVTfRC5KdA8LzKRIPhJST/471-assignment-1?node-id=0-1&t=t4OzaVexP1Vt9hWa-1
 
 Whole Project link: https://github.com/Fa11en-GG/SkillBridge-CSE_471_project
+
+#vercel Deployment: https://skillbridge-ackerman18.vercel.app/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgNzcnRjBmFwcF9pZA80Mzc2MjYzMTY5NzM3ODgAAR--z8JR3B9WexsrawbCPOs-u2Riuz05bY3RNs1TrfQgzpyb6cGbwmCGUdm59g_aem_Ly1WvYFm7Elu51pYltkB5A
